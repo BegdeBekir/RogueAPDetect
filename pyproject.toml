@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rogueapdetect"
+version = "1.0.0"
+description = "Compare every access point in range with the corporate WLAN — an allowlist of SSIDs, BSSIDs, vendors, security and channels, or just the corporate names — and flag evil twins, unknown radios with corporate names, look-alike SSIDs, karma / MANA devices, mobile hotspots and ad-hoc networks. Listening only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "wifi", "wireless", "802.11", "wpa2", "wpa3", "monitor-mode", "pcap", "rogue-ap", "evil-twin", "karma", "wids"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/RogueAPDetect"
+Issues = "https://github.com/BegdeBekir/RogueAPDetect/issues"
+
+[project.scripts]
+rogueapdetect = "rogueapdetect.cli:main"
+
+[tool.setuptools]
+packages = ["rogueapdetect"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
