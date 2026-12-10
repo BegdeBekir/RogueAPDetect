@@ -4,6 +4,10 @@
 
 **Compare every access point in range with the corporate WLAN — an allowlist of SSIDs, BSSIDs, vendors, security and channels, or just the corporate names — and flag evil twins, unknown radios with corporate names, look-alike SSIDs, karma / MANA devices, mobile hotspots and ad-hoc networks. Listening only.**
 
+![RogueAPDetect — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 A rogue access point is any radio that should not be part of the corporate air: an attacker's evil twin, an
 employee's travel router, a phone hotspot bridging a laptop to the internet, a device that answers every probe.
 RogueAPDetect finds them by comparison:

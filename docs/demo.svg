@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="948" height="708" viewBox="0 0 948 708" role="img" aria-label="rogueapdetect — virtual radio lab capture (mac80211_hwsim)">
+<rect width="948" height="708" rx="10" fill="#0d1117"/>
+<rect width="948" height="30" rx="10" fill="#161b22"/><rect y="20" width="948" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="474" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">rogueapdetect — virtual radio lab capture (mac80211_hwsim)</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">rogueapdetect --pcap attacks.pcap</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">SSID            BSSID              CH  SECURITY  VENDOR    DBM  VERDICT  WHY</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">--------------  -----------------  --  --------  --------  ---  -------  --------------------------</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">Starbucks WiFi  00:13:37:00:00:01  6   Open      00:13:37  -40  rogue    answers probes for 4 names</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">CORP-5G         00:11:22:33:44:03  36  WEP       00:11:22  -40  ok</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">CORP-WIFI       00:11:22:33:44:01  6   WPA2-PSK  00:11:22  -40  ok</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">CORP-WPA3       00:11:22:33:44:02  6   WPA3-SAE  00:11:22  -40  ok</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">FREE-0000       02:00:5a:00:00:00  1   Open      02:00:5a  -40  ok</tspan></text>
+<text x="20" y="215"><tspan fill="#c9d1d9">FREE-0037       12:01:5a:07:0d:01  1   Open      12:01:5a  -40  ok</tspan></text>
+<text x="20" y="233"><tspan fill="#c9d1d9">FREE-0074       22:02:5a:0e:1a:02  1   Open      22:02:5a  -40  ok</tspan></text>
+<text x="20" y="251"><tspan fill="#c9d1d9">FREE-0111       32:03:5a:15:27:03  1   Open      32:03:5a  -40  ok</tspan></text>
+<text x="20" y="269"><tspan fill="#c9d1d9">FREE-0148       02:04:5a:1c:34:04  1   Open      02:04:5a  -40  ok</tspan></text>
+<text x="20" y="287"><tspan fill="#c9d1d9">FREE-0185       12:05:5a:23:41:05  1   Open      12:05:5a  -40  ok</tspan></text>
+<text x="20" y="305"><tspan fill="#c9d1d9">FREE-0222       22:06:5a:2a:4e:06  1   Open      22:06:5a  -40  ok</tspan></text>
+<text x="20" y="323"><tspan fill="#c9d1d9">FREE-0259       32:07:5a:31:5b:07  1   Open      32:07:5a  -40  ok</tspan></text>
+<text x="20" y="341"><tspan fill="#c9d1d9">FREE-0296       02:08:5a:38:68:08  1   Open      02:08:5a  -40  ok</tspan></text>
+<text x="20" y="359"><tspan fill="#c9d1d9">FREE-0333       12:09:5a:3f:75:09  1   Open      12:09:5a  -40  ok</tspan></text>
+<text x="20" y="377"><tspan fill="#c9d1d9">FREE-0370       22:0a:5a:46:82:0a  1   Open      22:0a:5a  -40  ok</tspan></text>
+<text x="20" y="395"><tspan fill="#c9d1d9">FREE-0407       32:0b:5a:4d:8f:0b  1   Open      32:0b:5a  -40  ok</tspan></text>
+<text x="20" y="413"><tspan fill="#c9d1d9">FREE-0444       02:0c:5a:54:9c:0c  1   Open      02:0c:5a  -40  ok</tspan></text>
+<text x="20" y="431"><tspan fill="#c9d1d9">FREE-0481       12:0d:5a:5b:a9:0d  1   Open      12:0d:5a  -40  ok</tspan></text>
+<text x="20" y="449"><tspan fill="#c9d1d9">FREE-0518       22:0e:5a:62:b6:0e  1   Open      22:0e:5a  -40  ok</tspan></text>
+<text x="20" y="467"><tspan fill="#c9d1d9">FREE-0555       32:0f:5a:69:c3:0f  1   Open      32:0f:5a  -40  ok</tspan></text>
+<text x="20" y="485"><tspan fill="#c9d1d9">FREE-0592       02:10:5a:70:d0:10  1   Open      02:10:5a  -40  ok</tspan></text>
+<text x="20" y="503"><tspan fill="#c9d1d9">FREE-0629       12:11:5a:77:dd:11  1   Open      12:11:5a  -40  ok</tspan></text>
+<text x="20" y="521"><tspan fill="#c9d1d9">FREE-0666       22:12:5a:7e:ea:12  1   Open      22:12:5a  -40  ok</tspan></text>
+<text x="20" y="539"><tspan fill="#c9d1d9">FREE-0703       32:13:5a:85:f7:13  1   Open      32:13:5a  -40  ok</tspan></text>
+<text x="20" y="557"><tspan fill="#c9d1d9">FREE-0740       02:14:5a:8c:04:14  1   Open      02:14:5a  -40  ok</tspan></text>
+<text x="20" y="575"><tspan fill="#c9d1d9">FREE-0777       12:15:5a:93:11:15  1   Open      12:15:5a  -40  ok</tspan></text>
+<text x="20" y="593"><tspan fill="#c9d1d9">FREE-0814       22:16:5a:9a:1e:16  1   Open      22:16:5a  -40  ok</tspan></text>
+<text x="20" y="611"><tspan fill="#484f58" font-style="italic">… 17 more row(s)</tspan></text>
+<text x="20" y="647"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET                              FINDING</tspan></text>
+<text x="20" y="665"><tspan fill="#484f58">--------  ----------------------------------  ---------------------------------------------------------------------</tspan></text>
+<text x="20" y="683"><tspan fill="#ff5c5c" font-weight="bold">CRITICAL</tspan><tspan fill="#c9d1d9">  Starbucks WiFi (00:13:37:00:00:01)  One radio (00:13:37:00:00:01) answers probes for 4 different networks</tspan></text>
+</g>
+</svg>
